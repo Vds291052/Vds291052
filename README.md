@@ -1,13 +1,11 @@
-- 👋 Hi, I’m Vanessa da Silva
-- 👀 I’m interested in atuar na área de TI como desenvolvedor Phayton 
-- 🌱 I’m currently learning muito sobre linguagem de programação 
-- 💞️ I’m looking to collaborate com novos projetos de Front End e Back End
-- 📫 How to reach me (61) 98378-2767 
-- 😄 Pronouns: Vanvan
-- ⚡ Fun fact:Novos projetos
-- 💌 E-Mail: vanessa.vavane@qmail.com 
+# Vanessa da Silva
 
-<!---
-Vds291052/Vds291052 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Vendas consultivas, CRM e inteligência artificial aplicada a operações comerciais.
+
+- 🎓 Análise e Desenvolvimento de Sistemas | MBA em Segurança da Informação
+- 💼 8+ anos de prospecção, qualificação estratégica (SPIN, BANT, GPCT&BA) e fechamento
+- 🤖 Automação comercial, agentes de IA e social selling
+- 🛠️ Salesforce, RD Station, HubSpot, Kommo, Clint, Exact Spotter e Moskit
+- 📍 Brasília, Brasil | trabalho remoto
+- 🔗 Portfólio: https://vanessa-portifolio.vanessiazinha.workers.dev/
+- 💼 LinkedIn: https://www.linkedin.com/in/vanessa-silva-851298136
