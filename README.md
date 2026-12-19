@@ -7,5 +7,5 @@ Vendas consultivas, CRM e inteligência artificial aplicada a operações comerc
 - 🤖 Automação comercial, agentes de IA e social selling
 - 🛠️ Salesforce, RD Station, HubSpot, Kommo, Clint, Exact Spotter e Moskit
 - 📍 Brasília, Brasil | trabalho remoto
-- 🔗 Portfólio: https://vanessa-portifolio.vanessiazinha.workers.dev/
+- 🔗 Portfólio: https://vds291052.github.io/vanessa-silva-site/
 - 💼 LinkedIn: https://www.linkedin.com/in/vanessa-silva-851298136
