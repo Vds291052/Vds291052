@@ -24,8 +24,8 @@ Vendas consultivas, CRM e inteligência artificial aplicada a operações comerc
 
 <p align="center"><a href="https://wa.me/5511941573518"><img src="https://img.shields.io/badge/%F0%9F%93%B2%20WhatsApp%20comercial-25D366?style=for-the-badge" alt="📲 WhatsApp comercial"></a></p>
 <p align="center"><a href="https://wa.me/5561983782767"><img src="https://img.shields.io/badge/%F0%9F%93%B1%20WhatsApp%20pessoal-25D366?style=for-the-badge" alt="📱 WhatsApp pessoal"></a></p>
-<p align="center"><a href="mailto:vanessa.vavane@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20E-mail%20pessoal-16233a?style=for-the-badge" alt="✉️ E-mail pessoal"></a></p>
-<p align="center"><a href="mailto:comercial@vanessavavane.com.br"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20E-mail%20comercial-16233a?style=for-the-badge" alt="✉️ E-mail comercial"></a></p>
+<p align="center"><a href="mailto:vanessa.vavane@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20Email%20pessoal-16233a?style=for-the-badge" alt="✉️ Email pessoal"></a></p>
+<p align="center"><a href="mailto:comercial@vanessavavane.com.br"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20Email%20comercial-16233a?style=for-the-badge" alt="✉️ Email comercial"></a></p>
 
 ### Redes sociais
 
